@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Data Entry Slide Placeholder">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9d54b"/>
+      <stop offset="100%" stop-color="#f3b60b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="url(#bg1)"/>
+  <rect x="60" y="70" width="1080" height="620" rx="28" fill="#ffffff" fill-opacity="0.2"/>
+  <text x="110" y="210" font-family="Poppins, Arial, sans-serif" font-size="62" font-weight="700" fill="#1f2430">Royal Computers</text>
+  <text x="110" y="300" font-family="Poppins, Arial, sans-serif" font-size="96" font-weight="800" fill="#1f2430">DATA ENTRY</text>
+  <text x="110" y="372" font-family="Poppins, Arial, sans-serif" font-size="50" font-weight="600" fill="#1f2430">Practical Job-Ready Training</text>
+  <rect x="110" y="450" width="420" height="90" rx="16" fill="#1f2430"/>
+  <text x="155" y="508" font-family="Poppins, Arial, sans-serif" font-size="42" font-weight="600" fill="#ffffff">Call: 98480 65529</text>
+</svg>
