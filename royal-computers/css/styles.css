@@ -474,6 +474,7 @@ textarea:focus-visible {
   border: 1px solid transparent;
   color: var(--text-muted);
   transition: all var(--duration-base) var(--easing-standard);
+  flex-shrink: 0;
 }
 
 .settings-link:hover {
@@ -521,22 +522,23 @@ textarea:focus-visible {
 }
 
 .mobile-nav.is-open {
-  max-height: 360px;
+  max-height: 500px;
   border-top-color: var(--border-soft);
 }
 
 .mobile-nav-inner {
   display: grid;
-  gap: 6px;
+  gap: 10px;
   padding: 14px var(--section-x) 18px;
 }
 
 .mobile-nav a {
   display: block;
-  padding: 10px 10px;
+  padding: 12px 14px;
   border-radius: 8px;
   color: var(--text-default);
   font-weight: 500;
+  font-size: 0.95rem;
 }
 
 .mobile-nav a:hover,
@@ -547,21 +549,51 @@ textarea:focus-visible {
 }
 
 .mobile-nav .call-btn {
-  margin-top: 6px;
+  margin-top: 4px;
   width: 100%;
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  text-align: center;
 }
 
 .nav-language-select-mobile {
   width: 100%;
+  padding: 10px 12px;
 }
 
 .mobile-nav .theme-toggle {
   width: 100%;
   height: auto;
-  min-height: 40px;
+  min-height: 44px;
   border-radius: 8px;
   border: 1px solid var(--border-soft);
   background-color: var(--bg-surface-alt);
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--duration-base) var(--easing-standard);
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--text-default);
+}
+
+.mobile-nav .theme-toggle::before {
+  content: '🌙 Dark Mode';
+  display: block;
+}
+
+body.dark-mode .mobile-nav .theme-toggle::before {
+  content: '☀️ Light Mode';
+}
+
+.mobile-nav .theme-toggle:hover {
+  border-color: var(--border-strong);
+  background-color: var(--bg-surface);
 }
 
 main {
@@ -1844,6 +1876,10 @@ body.dark-mode .hero-wave::after {
     display: none;
   }
 
+  .header-actions .settings-link {
+    display: flex;
+  }
+
   .hero-grid,
   .video-grid,
   .courses-grid,
@@ -1937,10 +1973,16 @@ body.dark-mode .hero-wave::after {
 
   .hero-title {
     letter-spacing: -0.01em;
+    font-size: clamp(1.8rem, 8vw, 2.5rem);
   }
 
   .hero-subtitle {
     margin-top: 8px;
+    font-size: clamp(1rem, 4vw, 1.2rem);
+  }
+
+  .hero-description {
+    font-size: clamp(0.9rem, 3.5vw, 1rem);
   }
 
   .course-card,
