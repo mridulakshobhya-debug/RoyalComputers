@@ -1,0 +1,17 @@
+{
+  "name": "royal-computers",
+  "version": "1.0.0",
+  "description": "Royal Computers - Practical Computer Courses in Nalgonda",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server royal-computers -p 3000",
+    "start": "npx http-server royal-computers -p 3000"
+  },
+  "keywords": [
+    "computer-courses",
+    "training",
+    "education"
+  ],
+  "author": "",
+  "license": "ISC"
+}
