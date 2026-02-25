@@ -1,17 +1,7 @@
 {
-  "public": "royal-computers",
+  "buildCommand": "echo 'Static site'",
+  "outputDirectory": "royal-computers",
+  "public": true,
   "cleanUrls": true,
-  "trailingSlash": false,
-  "redirects": [
-    {
-      "source": "/",
-      "destination": "/index.html"
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/:path((?!.*\\.).*)",
-      "destination": "/$1.html"
-    }
-  ]
+  "trailingSlash": false
 }
