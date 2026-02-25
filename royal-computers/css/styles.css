@@ -1845,23 +1845,51 @@ body.dark-mode .hero-wave::after {
   }
 
   .header-inner {
-    grid-template-columns: 1fr auto auto;
-    gap: 10px;
+    grid-template-columns: 1fr auto auto auto auto;
+    gap: 6px;
     padding-top: 12px;
     padding-bottom: 12px;
   }
 
   .logo-image-header {
-    width: clamp(64px, 14vw, 82px);
-    max-height: 52px;
+    width: clamp(50px, 12vw, 75px);
+    max-height: 48px;
+    padding: 0;
   }
 
   .brand-text {
-    font-size: clamp(0.85rem, 2.8vw, 1rem);
+    font-size: clamp(0.8rem, 2.5vw, 0.95rem);
+    margin-right: -12px;
+  }
+
+  .brand {
+    gap: 0px;
   }
 
   .primary-nav {
+    display: flex;
+    gap: 4px;
+    position: relative;
+    right: auto;
+    top: auto;
+  }
+
+  .primary-nav a {
     display: none;
+  }
+
+  .primary-nav .nav-language-select {
+    display: inline-flex;
+    height: 28px;
+    font-size: 0.65rem;
+    padding: 2px 4px;
+    min-width: 70px;
+  }
+
+  .primary-nav .theme-toggle {
+    display: inline-flex;
+    width: 28px;
+    height: 28px;
   }
 
   .menu-toggle {
@@ -1877,7 +1905,7 @@ body.dark-mode .hero-wave::after {
   }
 
   .header-actions .settings-link {
-    display: flex;
+    display: none;
   }
 
   .hero-grid,
@@ -1952,12 +1980,12 @@ body.dark-mode .hero-wave::after {
   }
 
   .logo-image-header {
-    width: clamp(58px, 15vw, 74px);
-    max-height: 48px;
+    width: clamp(60px, 16vw, 78px);
+    max-height: 52px;
   }
 
   .brand-text {
-    font-size: 0.78rem;
+    font-size: clamp(0.85rem, 3vw, 0.95rem);
   }
 
   .logo-image-footer {
